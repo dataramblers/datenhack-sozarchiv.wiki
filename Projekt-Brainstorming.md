@@ -43,3 +43,16 @@
 - Backend: Graphendatenbank? Triplestore? Documentstore?
 - IIIF?
 - Kommunikation nach aussen
+
+### Hinweise zu innovativer Bildviewer
+- ich finde Bildviewer natürlich sehr schön
+- würde jedoch versuchen, etwas zu nehmen was schon da ist
+- spontan fallen mir drei Sachen ein
+  - Multivio von Rero (mit öffentlichem e-lib Geld finanziert)
+    - https://www.multivio.org/main/
+    - https://www.frontiersin.org/articles/10.3389/fninf.2014.00053/full
+  - DFG Viewer (http://dfg-viewer.de/)
+  - IIIF hier fällt mir sponatn der Vortrag von Leander Seige auf dem letzten 34c3 ein
+    - https://media.ccc.de/v/34c3-8853-international_image_interoperability_framework_iiif_kulturinstitutionen_schaffen_interoperable_schnittstellen_fur_digitalisiertes_kulturgut
+    - Wir kennen Leander recht gut.Ohne mir das im Detail angesehen zu haben, bin ich mir sicher, dass da schon sehr viele nützliche Dinge vorhanden sind
+- ich sehr mich im Moment vor allem beim Thema "Anreicherung und Verlinkung von Metadaten" Wenn ich weitere Töpfe aufmache, bin ich restlos verzettelt....   
