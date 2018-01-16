@@ -26,6 +26,19 @@ Für das weitere Vorgehen sehe ich folgende Eckpunkte:
 - [Bildarchiv des Lebensmittelverein Zürich (LVZ)](https://data.stadt-zuerich.ch/dataset/sozialarchiv-lvz)
 - [Fotosammlung: Wandervogel - Schweizerischer Bund für alkoholfreie Jugendwanderungen](https://data.stadt-zuerich.ch/dataset/sozialarchiv-wandervogel)
 
+Vorhandene Metadaten für alle drei Quellen:
+
+- Signatur: Eindeutige Signatur des Fotos (Typ: CHAR)
+- Titel: Titel und Beschreibung des Fotos (Typ: CHAR)
+- Zeit: Zeitangabe, wann das Foto entstanden ist. Das Attribut beinhaltet verschiedene Zeitgruppierungen. Z.B. «Neuzeit;20.Jh;1901-1950;1941-1950; 1944». (Typ: CHAR)
+- Ort: Ortsangabe, wo das Foto geschossen wurde. Das Attribut beinhaltet verschiedene räumliche Gruppierungen: «Kontinent;Land;Region;Ort». Z.B. «Europa;Frankreich;Rhône-Alpes;Lyon». (Typ: CHAR)
+
+Vorhandene Schnittstellen/Auslieferungsformen der Daten (für alle drei Quellen):
+
+- keine Schnittstellen zu einer Datenbankhaltung [??Ist das korrekt, ich habe jedenfalls keine gefunden??]
+- Bilder: tif-Dateien stehen gezippt auf der Webseite bereit
+- Metadaten: stehen in einer csv-Datei auf der Webseite bereit
+
 ## Vorschläge, Ideen, Links für das Datenhack-Projekt
 
 ### Anreicherung und Verlinkung von Metadaten
