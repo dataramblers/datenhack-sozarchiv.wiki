@@ -36,17 +36,17 @@ Für das weitere Vorgehen sehe ich folgende Eckpunkte:
 ### Visualisierungen von Metadaten
 - Anordnung auf Zeitachse (da vielfach vorhanden)
 - Anordnung auf Karte (da vielfach vorhanden)
+- In Handschriftensammlung anhand von verschiedenen Metadaten stufenweise eintauchen, wobei bei jeder Auswahl die gesamte Sammlung wie in einem Diagramm visualisiert wird: [Demonstrator](https://uclab.fh-potsdam.de/fw4/), [Screenshots](https://uclab.fh-potsdam.de/vikus/) (falls Demonstrator nicht läuft)
+- Visualisierung Münzkabinett mit interessanter Implementation von Auswahl-Filtern: [Visualisierung](https://uclab.fh-potsdam.de/coins/), [Auswahl-Filter](http://ikmk.smb.museum/tag_search?lang=de)
 
 ### Innovativer Bildviewer
-- "Spaziergänge" durch eine Sammlung
+- "Spaziergänge" durch eine Sammlung, basierend auf IIIF
   - Spaziergang durch Kunstgalerie ([Digirati](https://digirati.com)): [Demonstrator](http://digirati-co-uk.github.io/iiif-gallery/src/), [Code](https://github.com/digirati-co-uk/iiif-gallery), [Anmerkungen zum Code](https://github.com/digirati-co-uk/iiif-gallery/blob/master/design-notes.md)
-  - Entlang einer Erzählung ein Objekt anhand einzelner Details erschliessen ([Digirati](https://digirati.com)): [Demonstrator 1](http://ghp.wellcomecollection.org/annotation-viewer/quilt), [Demonstrator 2](http://ghp.wellcomecollection.org/annotation-viewer/quilt/#8)
-- Unterschiedliche Umsetzungen für Ausschnittserläuterungen anhand von Holbeins "Die Gesandten" ([Cogapp](https://www.cogapp.com/)):
+  - Entlang einer Erzählung ein Objekt anhand einzelner Details erschliessen, basierend auf IIIF ([Digirati](https://digirati.com)): [Demonstrator 1](http://ghp.wellcomecollection.org/annotation-viewer/quilt), [Demonstrator 2](http://ghp.wellcomecollection.org/annotation-viewer/quilt/#8)
+- Unterschiedliche Umsetzungen für Ausschnittserläuterungen anhand von Holbeins "Die Gesandten" basierend auf IIIF ([Cogapp](https://www.cogapp.com/)):
   - [Basic](http://storiiies.cogapp.com/demos/holbein/basic)
   - [Viewer](http://storiiies.cogapp.com/demos/holbein/viewer)
   - [Zooming](http://storiiies.cogapp.com/demos/holbein/zooming)
-- In Handschriftensammlung anhand von Kriterien stufenweise eintauchen, wobei bei jeder Auswahl die gesamte Sammlung wie in einem Diagramm visualisiert wird: [Demonstrator](https://uclab.fh-potsdam.de/fw4/), [Screenshots](https://uclab.fh-potsdam.de/vikus/) (falls Demonstrator nicht läuft)
-- Visualisierung Münzkabinett mit interessanter Implementation von Auswahl-Filtern: [Visualisierung](https://uclab.fh-potsdam.de/coins/), [Auswahl-Filter](http://ikmk.smb.museum/tag_search?lang=de)
 
 ## Benötigtes Wissen / Tools
 
