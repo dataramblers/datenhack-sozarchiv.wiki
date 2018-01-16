@@ -82,11 +82,6 @@ Mehr oder weniger wilde Spekulationen. Bitte gerne ändern! Und ergänzen sowies
 ### Innovativer Bildviewer
 - "Spaziergänge" durch eine Sammlung, basierend auf IIIF
   - Spaziergang durch Kunstgalerie ([Digirati](https://digirati.com)): [Demonstrator](http://digirati-co-uk.github.io/iiif-gallery/src/), [Code](https://github.com/digirati-co-uk/iiif-gallery), [Anmerkungen zum Code](https://github.com/digirati-co-uk/iiif-gallery/blob/master/design-notes.md)
-  - Entlang einer Erzählung ein Objekt anhand einzelner Details erschliessen, basierend auf IIIF ([Digirati](https://digirati.com)): [Demonstrator 1](http://ghp.wellcomecollection.org/annotation-viewer/quilt), [Demonstrator 2](http://ghp.wellcomecollection.org/annotation-viewer/quilt/#8)
-- Unterschiedliche Umsetzungen für Ausschnittserläuterungen anhand von Holbeins "Die Gesandten" basierend auf IIIF ([Cogapp](https://www.cogapp.com/)):
-  - [Basic](http://storiiies.cogapp.com/demos/holbein/basic)
-  - [Viewer](http://storiiies.cogapp.com/demos/holbein/viewer)
-  - [Zooming](http://storiiies.cogapp.com/demos/holbein/zooming)
 
 ## Benötigtes Wissen / Tools
 
