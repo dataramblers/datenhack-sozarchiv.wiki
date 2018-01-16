@@ -36,8 +36,8 @@ Für das weitere Vorgehen sehe ich folgende Eckpunkte:
 ### Visualisierungen von Metadaten
 - Anordnung auf Zeitachse (da vielfach vorhanden)
 - Anordnung auf Karte (da vielfach vorhanden)
-- In Handschriftensammlung anhand von verschiedenen Metadaten stufenweise eintauchen, wobei bei jeder Auswahl die gesamte Sammlung wie in einem Diagramm visualisiert wird: [Demonstrator](https://uclab.fh-potsdam.de/fw4/), [Screenshots](https://uclab.fh-potsdam.de/vikus/) (falls Demonstrator nicht läuft)
-- Visualisierung Münzkabinett mit interessanter Implementation von Auswahl-Filtern: [Visualisierung](https://uclab.fh-potsdam.de/coins/), [Auswahl-Filter](http://ikmk.smb.museum/tag_search?lang=de)
+- Anregung: In Handschriftensammlung anhand von verschiedenen Metadaten stufenweise eintauchen, wobei bei jeder Auswahl die gesamte Sammlung wie in einem Diagramm visualisiert wird: [Demonstrator](https://uclab.fh-potsdam.de/fw4/), [Screenshots](https://uclab.fh-potsdam.de/vikus/) (falls Demonstrator nicht läuft)
+- Anregung: Visualisierung Münzkabinett mit interessanter Implementation von Auswahl-Filtern: [Visualisierung](https://uclab.fh-potsdam.de/coins/), [Auswahl-Filter](http://ikmk.smb.museum/tag_search?lang=de)
 
 ### Innovativer Bildviewer
 - "Spaziergänge" durch eine Sammlung, basierend auf IIIF
