@@ -39,6 +39,10 @@ Vorhandene Schnittstellen/Auslieferungsformen der Daten (für alle drei Quellen)
 - Bilder: tif-Dateien stehen gezippt auf der Webseite bereit
 - Metadaten: stehen in einer csv-Datei auf der Webseite bereit
 
+### Meinungsbild, welche Quelle wir (primär) nehmen wollen:
+
+- Andrea: Habe keine super starken Präferenzen. Von der Datenstruktur und den Formaten scheinen mir alle drei quasi identisch zu sein. Inhaltlich interessiert mich der LVZ am wenigsten, und beim Wandervogelverein habe ich ein bisschen Bedenken, dass das völkisch-gruselig werden könnte.
+
 ## Vorschläge, Ideen, Links für das Datenhack-Projekt
 
 ### Use Cases, User Stories
