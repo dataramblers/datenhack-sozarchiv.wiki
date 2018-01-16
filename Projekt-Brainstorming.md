@@ -102,6 +102,9 @@ Mehr oder weniger wilde Spekulationen. Bitte gerne ändern! Und ergänzen sowies
 - Kommunikation nach aussen
 
 ### Hinweise zu innovativer Bildviewer
+
+[Günter:]
+
 - ich finde Bildviewer natürlich sehr schön
 - würde jedoch versuchen, etwas zu nehmen was schon da ist
 - spontan fallen mir drei Sachen ein
@@ -112,4 +115,23 @@ Mehr oder weniger wilde Spekulationen. Bitte gerne ändern! Und ergänzen sowies
   - IIIF hier fällt mir sponatn der Vortrag von Leander Seige auf dem letzten 34c3 ein
     - https://media.ccc.de/v/34c3-8853-international_image_interoperability_framework_iiif_kulturinstitutionen_schaffen_interoperable_schnittstellen_fur_digitalisiertes_kulturgut
     - Wir kennen Leander recht gut.Ohne mir das im Detail angesehen zu haben, bin ich mir sicher, dass da schon sehr viele nützliche Dinge vorhanden sind
-- ich sehr mich im Moment vor allem beim Thema "Anreicherung und Verlinkung von Metadaten" Wenn ich weitere Töpfe aufmache, bin ich restlos verzettelt....   
+
+- [Andrea:] Ich sehe das genauso wie Günter. Wenn man die tif-Dateien auf einen IIIF-Server stellen würde, könnte man verschiedene bereits vorhandene IIIF-Viewer benutzen. Anders als bei Manuskripten oder Kunstwerken geht es beim Anschauen der Archivbilder wohl eher nicht um Detailansichten, sondern um geschickte Möglichkeiten, durch das Material durchzublättern, es zu entdecken und zu erschließen.
+
+- [Günter:] ich sehr mich im Moment vor allem beim Thema "Anreicherung und Verlinkung von Metadaten" Wenn ich weitere Töpfe aufmache, bin ich restlos verzettelt...
+
+### Hinweise zu Anreicherung und Verlinkung von Metadaten
+
+#### Anreichern / Erweitern der bereits vorhandenen Daten
+
+- [Andrea:] Ich sehe nicht, wie man Ort- und Zeitangabe anreichern/erweitern könnte. Und viel mehr gibts nicht an Metadaten (wenn ich das richtig sehe). Kann jemand ein Beispiel geben?
+- [Andrea:] Ich sehe eher das Potenzial zur Standardisierung und Verknüpfung mit Normdaten. Je nach Qualität der Ausgangsdaten könnte das allerdings viel händisches Datenaufräumen bedeuten, und das ist nicht das, was man in einem Hackathon macht, oder?
+- [Andrea:] Ich habe mal auszugsweise angeschaut, was im Feld "Titel" eigentlich so drin steht. Jemand, die/der versiert in automatisierten Textanalysen ist, könnte vielleicht aus den Titel-Feldern was rausholen, was als zusätzliche Verschlagwortung verwendbar wäre? Ich bin leider nicht so jemand Versiertes.
+
+#### Serialisierungsbackend
+
+- [Andrea:] Was wäre eine exemplarische Endanwendung, die man mit einem Serialisierungsbackend realisieren könnte, die ohne nicht geht? Ich denke, wir bräuchten etwas Vorzeigbares, was den Nutzen anschaulich macht und womit Leute konkret arbeiten können. Vielleicht ist bei den Use Cases / User Stories was passendes dabei?
+
+#### Austausch / Verlinkung der Daten mit grösseren sets (speziell wikidata)
+
+- [Andrea:] Wir können mit Orten und mit Zeiten verlinken. Mehr Metadaten haben wir nicht. Aber Orte und Zeiten sind so generisch, dass sich daraus keine weiteren interessanten "Hangelpfade" in einer Graphenstruktur ergeben. Bzw. zu einem Ort oder zu einer Zeit gibt es jeweils hunderte weiterführende Pfade. Oder an was denkt ihr dabei? Ist z.B. sowas wie "Was war an diesem Tag in dieser Stadt sonst noch los?" realisierbar?
