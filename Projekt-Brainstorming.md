@@ -41,6 +41,33 @@ Vorhandene Schnittstellen/Auslieferungsformen der Daten (für alle drei Quellen)
 
 ## Vorschläge, Ideen, Links für das Datenhack-Projekt
 
+### Use Cases, User Stories
+
+Mehr oder weniger wilde Spekulationen. Bitte gerne ändern! Und ergänzen sowieso!
+
+- Als Archivnutzerin möchte ich ein Bild und die zugehörigen Metadaten in einer Ansicht anschauen.
+- Als Archivnutzerin möchte ich eine Liste der Bildtitel aller Bilder von einem bestimmten Ort, in Kombination mit einer bestimmten Zeit überfliegen, um anhand der Bildtitel möglicherweise interessante Bilder für mich zu finden. Wenn ich vom Titel her denke, dass mich ein Bild interessieren könnte, möchte ich mit minimalstem Aufwand einen Blick darauf werfen, um zu sehen, ob es ist, was ich dachte (z.B. per Mouse-Over wie bei e-codices, oder per Klick).
+- Als Archivnutzerin möchte ich die Bildertitel durchsuchen, um für mich interessante Bilder zu finden. Mein Suchbegriff soll möglichst semantisch "übersetzt" werden, damit ich alle inhaltlich relevanten Bilder finde.
+- Als Archivnutzerin (SAH) möchte ich Bilder nach inhaltlichen Eigenschaften des Abgebildeten filtern, z.B. nach: abgebildete Personen (z.B. Kinder, Erwachsene, Geschlecht), abgebildete Tätigkeiten (z.B. spielen, demonstrieren, in Empfang nehmen), Institution oder Anlass (z.B. Fabrik xy, Fest xy)
+- Als Modeforscherin interessieren mich die abgebildeten Kleider der 40er und 50er Jahre.
+- Als Möbelforscherin interessieren mich die abgebildeten Möbel, die vom SAH gespendet wurden.
+- Als Kunstwissenschaftlerin interessieren mich fotografisch-ästhetische Eigenschaften der Bilder (z.B. Komposition, Ausschnitt, ...?).
+- Als Historikerin der Arbeiterschicht interessieren mich...???
+- Wenn mich ein Bild von einem Ort interessiert, den ich nicht kenne, möchte ich per Klick auf den genannten Ort den Ort auf der Karte sehen und mehr Informationen dazu erhalten, insbesondere Informationen über die spezifische Beziehung des SAH zu diesem Ort.
+- Als SAH-Forscherin möchte ich den Umfang und die Struktur des Gesamtbestandes verstehen, um meine Funde wissenschaftlich fundiert methodisch einzuordnen (z.B. hinsichtlich Repräsentativität). Dafür möchte ich zum Beispiel sehen, wieviele Bilder anteilig pro Ort oder pro Zeitraum vorhanden sind, und wie dies im Verhältnis zur Aktivitäts-Intensität des SAH an diesen Orten und zu diesen Zeiten steht.
+- Als politisch interessierter Alltagsmensch möchte ich mal eine etwas andere Postkarte zu meinem Wohn- oder Ferienort erstellen, zum Beispiel, um einen besonderen Urlaubsgruß oder einen Gruß zum 1. Mai zu verschicken. Oder ich möchte eine besondere Glückwunschkarte zum Geburtstag einer politisch interessierten Freundin kreieren, mit einem Foto, das an deren Geburtstag aufgenommen wurde.
+- Als Verlag möchte ich attraktive Bilder für informative Kalender finden.
+- Als Bildagentur möchte ich Bilder mit berühmten Personen finden. [Oder wie oder was suchen Bildagenturen? Gibt es die überhaupt noch?]
+- Als Archivnutzerin möchte ich Bilder markieren, die ich interessant finde. Das Programm soll entdecken, sobald es zwischen meinen markierten Bildern Ähnlichkeiten gibt, und soll mir weitere ähnliche Bilder anzeigen. ("ähnlich" könnte alles mögliche sein, von Mustererkennung im Bild über Metadaten über Wörter im Titel-Feld, bis zu ...).
+- Als Forscherin möchte ich Bilder taggen und gruppieren, um meine bisherigen Funde später gleich wieder zu finden und zu überblicken, sowie als ersten Auswertungsschritt für meine Forschungsfrage.
+- Als Archiv, das wenig Finanzmittel hat, möchte ich die Metadaten, die Forschende während ihrer Arbeit mit meinem Archivmaterial kreieren, in meine Bestandsbeschreibung einfliessen lassen.
+- Als Forscherin, die nur exemplarisch mit Bildern arbeitet, möchte ich Bilder in meinem Literaturverwaltungsprogramm mit verwalten.
+- Als historisch interessierte Person möchte ich eine Diashow aus Archivbildern als Bildschirmschoner laufen lassen.
+- Als Popular-Culture-Fan möchte ich (Poster, Magnete, Blechschilder, ???) aus den Werbeplakaten des LVZ machen.
+- Als Ausstellungskuratorin suche ich ausstellungsgeeignete, repräsentative Bilder im Archivbestand.
+- Als Forscherin zum Thema xy möchte ich Bilder und Daten aus anderen relevanten Archiven, Datenbanken und Informationsquellen direkt mit nutzen, oder zumindest eine Linkliste aller für mich relevanten Datenquellen angezeigt bekommen.
+
+
 ### Anreicherung und Verlinkung von Metadaten
 - Anreichern / Erweitern der bereits vorhandenen Daten
 - Serialisierungsbackend
