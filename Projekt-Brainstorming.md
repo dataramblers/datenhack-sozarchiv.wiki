@@ -1,3 +1,25 @@
+## Zusammenfassend Stand der Dinge (10.01.)
+
+Auf Grund eurer Vorschläge sehe ich vier Richtungen, in der ein Projekt gehen könnte, nämlich Erarbeitung von Tools bzw. Verfahren
+- zur Anreicherung von Metadaten,
+- zur Visualisierung von Metadaten,
+- für Bildannotation oder
+- für die Exploration des Bestandes
+
+Da wir wohl alle nur über sehr beschränkte zeitliche Ressourcen verfügen, schlage ich vor, dass wir uns auf einen oder höchstens zwei der Themenkomplexe konzentrieren und unser weiteres Brainstorming entsprechend fokussieren. Ich sehe meine Fähigkeiten am ehesten in den ersten zwei Komplexen, bin aber auch durchaus offen für die anderen beiden. Wo seht ihr euch am ehesten?
+
+Weiter denke ich, dass wir uns auf ein einziges Datenset konzentrieren sollten, auch wenn die App idealerweise so generisch ist, dass ohne weitres auch andere Bilddaten eingespielt werden können. Meine Präferenz liegt hier bei der Fotosammlung des SAH, möchte aber natürlich auch hier gerne euer Interesse kennen.
+
+Für das weitere Vorgehen sehe ich folgende Eckpunkte:
+
+1. Auswahl Datenset (möglichst bald, nach Rückmeldung eurerseits)
+2. Festlegen der Art des Projektes (ebenfalls möglichst bald)
+3. Fokussiertes Brainstorming (auf Wiki). Ziele: Umfang und Zweck der Applikation festgelegt; Features und zu verwendende Tools aufgelistet; Entwicklungsschritte definiert. Abschluss möglichst bis Ende Monat
+4. Aufteilung der Arbeiten nach Interesse, Expertise und zeitlichen Ressourcen (ab Februar). Neben der eigentlichen Entwicklung sehe ich weitere Aufgaben im Testing (UI und UX), ideelle Begleitung des Projektes (fachliche Inputs geben etc.), Koordination, ev. Kommunikation gegen aussen
+5. Aufsetzen der Infrastruktur, Implementierung (bis Anfang Mai), kontinuierliches Testing
+6. Beta-Testing
+7. Abschluss Mitte Mai
+
 ## Mögliche Quellen
 
 - [Bildarchiv des Schweizerischen Arbeiterhilfswerks (SAH)](https://data.stadt-zuerich.ch/dataset/sozialarchiv-sah)
