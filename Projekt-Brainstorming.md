@@ -8,7 +8,7 @@ Auf Grund eurer Vorschläge sehe ich vier Richtungen, in der ein Projekt gehen k
 
 Da wir wohl alle nur über sehr beschränkte zeitliche Ressourcen verfügen, schlage ich vor, dass wir uns auf einen oder höchstens zwei der Themenkomplexe konzentrieren und unser weiteres Brainstorming entsprechend fokussieren. Ich sehe meine Fähigkeiten am ehesten in den ersten zwei Komplexen, bin aber auch durchaus offen für die anderen beiden. Wo seht ihr euch am ehesten?
 
-Weiter denke ich, dass wir uns auf ein einziges Datenset konzentrieren sollten, auch wenn die App idealerweise so generisch ist, dass ohne weitres auch andere Bilddaten eingespielt werden können. Meine Präferenz liegt hier bei der Fotosammlung des SAH, möchte aber natürlich auch hier gerne euer Interesse kennen.
+Weiter denke ich, dass wir uns auf ein einziges Datenset konzentrieren sollten, auch wenn die App idealerweise so generisch ist, dass ohne weitres auch andere Bilddaten eingespielt werden können. 
 
 Für das weitere Vorgehen sehe ich folgende Eckpunkte:
 
@@ -35,13 +35,14 @@ Vorhandene Metadaten für alle drei Quellen:
 
 Vorhandene Schnittstellen/Auslieferungsformen der Daten (für alle drei Quellen):
 
-- keine Schnittstellen zu einer Datenbankhaltung [??Ist das korrekt, ich habe jedenfalls keine gefunden??]
+- keine Schnittstellen zu einer Datenbankhaltung [??Ist das korrekt, ich habe jedenfalls keine gefunden??] [Mir ist auch keine bekannt -> Wir brauchen auf jeden Fall eine Bildserver-Lösung]
 - Bilder: tif-Dateien stehen gezippt auf der Webseite bereit
 - Metadaten: stehen in einer csv-Datei auf der Webseite bereit
 
 ### Meinungsbild, welche Quelle wir (primär) nehmen wollen:
 
 - Andrea: Habe keine super starken Präferenzen. Von der Datenstruktur und den Formaten scheinen mir alle drei quasi identisch zu sein. Inhaltlich interessiert mich der LVZ am wenigsten, und beim Wandervogelverein habe ich ein bisschen Bedenken, dass das völkisch-gruselig werden könnte.
+- Sebastian: Meine Präferenz liegt bei der Fotosammlung des SAH
 
 ## Vorschläge, Ideen, Links für das Datenhack-Projekt
 
@@ -53,6 +54,7 @@ Mehr oder weniger wilde Spekulationen. Bitte gerne ändern! Und ergänzen sowies
 - Als Archivnutzerin möchte ich eine Liste der Bildtitel aller Bilder von einem bestimmten Ort, in Kombination mit einer bestimmten Zeit überfliegen, um anhand der Bildtitel möglicherweise interessante Bilder für mich zu finden. Wenn ich vom Titel her denke, dass mich ein Bild interessieren könnte, möchte ich mit minimalstem Aufwand einen Blick darauf werfen, um zu sehen, ob es ist, was ich dachte (z.B. per Mouse-Over wie bei e-codices, oder per Klick).
 - Als Archivnutzerin möchte ich die Bildertitel durchsuchen, um für mich interessante Bilder zu finden. Mein Suchbegriff soll möglichst semantisch "übersetzt" werden, damit ich alle inhaltlich relevanten Bilder finde.
 - Als Archivnutzerin (SAH) möchte ich Bilder nach inhaltlichen Eigenschaften des Abgebildeten filtern, z.B. nach: abgebildete Personen (z.B. Kinder, Erwachsene, Geschlecht), abgebildete Tätigkeiten (z.B. spielen, demonstrieren, in Empfang nehmen), Institution oder Anlass (z.B. Fabrik xy, Fest xy)
+- Als Archivnutzer möchte ich Bilder inhaltlich geordnet durchsehen können, um einen Eindruck von der inhaltlichen Qualität des Bestandes zu kriegen
 - Als Modeforscherin interessieren mich die abgebildeten Kleider der 40er und 50er Jahre.
 - Als Möbelforscherin interessieren mich die abgebildeten Möbel, die vom SAH gespendet wurden.
 - Als Kunstwissenschaftlerin interessieren mich fotografisch-ästhetische Eigenschaften der Bilder (z.B. Komposition, Ausschnitt, ...?).
@@ -70,6 +72,10 @@ Mehr oder weniger wilde Spekulationen. Bitte gerne ändern! Und ergänzen sowies
 - Als Popular-Culture-Fan möchte ich (Poster, Magnete, Blechschilder, ???) aus den Werbeplakaten des LVZ machen.
 - Als Ausstellungskuratorin suche ich ausstellungsgeeignete, repräsentative Bilder im Archivbestand.
 - Als Forscherin zum Thema xy möchte ich Bilder und Daten aus anderen relevanten Archiven, Datenbanken und Informationsquellen direkt mit nutzen, oder zumindest eine Linkliste aller für mich relevanten Datenquellen angezeigt bekommen.
+- Als enthusiastische Hobbyforscherin möchte ich die Möglichkeit haben, Metadaten zu den Bildern zu ergänzen und diese für andere sichtbar zu machen
+- Als ebenso enthusiastischer Hobbyforscher möchte ich Personen, Gegenstände etc. auf den Bildern taggen können und diese Tags mit anderen teilen
+- Als faule, doch kenntnisreiche Hobbyforscherin möchte ich eine Rangliste der "Top-Kontribuierenden" haben, um meinen Ehrgeiz anzustacheln
+- Als Archivarin möchte ich mit wenig IT-Kenntnissen weitere Bestände über die Software zugänglich machen
 
 
 ### Anreicherung und Verlinkung von Metadaten
