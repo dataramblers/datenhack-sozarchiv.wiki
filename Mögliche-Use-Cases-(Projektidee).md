@@ -31,7 +31,19 @@ Mehr oder weniger wilde Spekulationen. Bitte gerne ändern! Und ergänzen sowies
 - Als faule, doch kenntnisreiche Hobbyforscherin möchte ich eine Rangliste der "Top-Kontribuierenden" haben, um meinen Ehrgeiz anzustacheln
 - Als Archivarin möchte ich mit wenig IT-Kenntnissen weitere Bestände über die Software zugänglich machen
 
-## Anreicherung und Verlinkung von Metadaten
+## Service zur Anreicherung und Verlinkung von Metadaten
+
+Bereitstellung eines (kleinen) service, der
+- die Anreicherung / Erweiterung der Daten ermöglicht
+- Serialisierungsbackend
+- Austausch / Verlinkung der Daten mit grösseren sets (speziell wikidata)
+
+Möglicher Workflow [oder was genau ist mit so einem Service gemeint? AN]:
+
+- Ich rufe eine Webseite auf.
+- Ich gebe in einem Dialog die tif-zip-Datei (Bilder) und die zugehörige csv-Datei (Metadaten) an.
+- Ich gebe an, was für Metadaten ich habe. Daraufhin bekomme ich eine Auswahl von gängigen Normdaten, mit denen ich meine Daten gerne (halb-)automatisch angereichert oder verlinkt haben möchte.
+- Ich sehe eine komfortable Anzeige meiner Metadaten und bekomme komfortable Eingabefelder, um weitere Metadaten per Hand einzugeben, wo möglich gruppiert für mehrere Bilder auf einmal.
 
 ### Anreichern / Erweitern der bereits vorhandenen Daten
 
