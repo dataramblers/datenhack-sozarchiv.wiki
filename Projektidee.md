@@ -1,52 +1,6 @@
-## Zusammenfassend Stand der Dinge (10.01.)
+Diese Seite sammelt verschiedene Ideen, in welche Richtung das Projekt gehen könnte. Ziel: Wir sollten uns auf ein Datenset und einen oder höchstens zwei Themenkomplexe konzentrieren. Auf welche?
 
-Auf Grund eurer Vorschläge sehe ich vier Richtungen, in der ein Projekt gehen könnte, nämlich Erarbeitung von Tools bzw. Verfahren
-- zur Anreicherung von Metadaten,
-- zur Visualisierung von Metadaten,
-- für Bildannotation oder
-- für die Exploration des Bestandes
-
-Da wir wohl alle nur über sehr beschränkte zeitliche Ressourcen verfügen, schlage ich vor, dass wir uns auf einen oder höchstens zwei der Themenkomplexe konzentrieren und unser weiteres Brainstorming entsprechend fokussieren. Ich sehe meine Fähigkeiten am ehesten in den ersten zwei Komplexen, bin aber auch durchaus offen für die anderen beiden. Wo seht ihr euch am ehesten?
-
-Weiter denke ich, dass wir uns auf ein einziges Datenset konzentrieren sollten, auch wenn die App idealerweise so generisch ist, dass ohne weitres auch andere Bilddaten eingespielt werden können. 
-
-Für das weitere Vorgehen sehe ich folgende Eckpunkte:
-
-1. [ ] Auswahl Datenset (möglichst bald, nach Rückmeldung eurerseits)
-2. [ ] Festlegen der Art des Projektes (ebenfalls möglichst bald)
-3. [ ] Fokussiertes Brainstorming (auf Wiki). Ziele: Umfang und Zweck der Applikation festgelegt; Features und zu verwendende Tools aufgelistet; Entwicklungsschritte definiert. Abschluss möglichst bis Ende Monat
-4. [ ] Aufteilung der Arbeiten nach Interesse, Expertise und zeitlichen Ressourcen (ab Februar). Neben der eigentlichen Entwicklung sehe ich weitere Aufgaben im Testing (UI und UX), ideelle Begleitung des Projektes (fachliche Inputs geben etc.), Koordination, ev. Kommunikation gegen aussen
-5. [ ] Aufsetzen der Infrastruktur, Implementierung (bis Anfang Mai), kontinuierliches Testing
-6. [ ] Beta-Testing
-7. [ ] Abschluss Mitte Mai
-
-## Mögliche Quellen
-
-- [Bildarchiv des Schweizerischen Arbeiterhilfswerks (SAH)](https://data.stadt-zuerich.ch/dataset/sozialarchiv-sah)
-- [Bildarchiv des Lebensmittelverein Zürich (LVZ)](https://data.stadt-zuerich.ch/dataset/sozialarchiv-lvz)
-- [Fotosammlung: Wandervogel - Schweizerischer Bund für alkoholfreie Jugendwanderungen](https://data.stadt-zuerich.ch/dataset/sozialarchiv-wandervogel)
-
-Vorhandene Metadaten für alle drei Quellen:
-
-- Signatur: Eindeutige Signatur des Fotos (Typ: CHAR)
-- Titel: Titel und Beschreibung des Fotos (Typ: CHAR)
-- Zeit: Zeitangabe, wann das Foto entstanden ist. Das Attribut beinhaltet verschiedene Zeitgruppierungen. Z.B. «Neuzeit;20.Jh;1901-1950;1941-1950; 1944». (Typ: CHAR)
-- Ort: Ortsangabe, wo das Foto geschossen wurde. Das Attribut beinhaltet verschiedene räumliche Gruppierungen: «Kontinent;Land;Region;Ort». Z.B. «Europa;Frankreich;Rhône-Alpes;Lyon». (Typ: CHAR)
-
-Vorhandene Schnittstellen/Auslieferungsformen der Daten (für alle drei Quellen):
-
-- keine Schnittstellen zu einer Datenbankhaltung [??Ist das korrekt, ich habe jedenfalls keine gefunden??] [Mir ist auch keine bekannt -> Wir brauchen auf jeden Fall eine Bildserver-Lösung]
-- Bilder: tif-Dateien stehen gezippt auf der Webseite bereit
-- Metadaten: stehen in einer csv-Datei auf der Webseite bereit
-
-### Meinungsbild, welche Quelle wir (primär) nehmen wollen:
-
-- Andrea: Habe keine super starken Präferenzen. Von der Datenstruktur und den Formaten scheinen mir alle drei quasi identisch zu sein. Inhaltlich interessiert mich der LVZ am wenigsten, und beim Wandervogelverein habe ich ein bisschen Bedenken, dass das völkisch-gruselig werden könnte.
-- Sebastian: Meine Präferenz liegt bei der Fotosammlung des SAH
-
-## Vorschläge, Ideen, Links für das Datenhack-Projekt
-
-### Use Cases, User Stories
+## Mögliche User Stories
 
 Mehr oder weniger wilde Spekulationen. Bitte gerne ändern! Und ergänzen sowieso!
 
@@ -77,41 +31,32 @@ Mehr oder weniger wilde Spekulationen. Bitte gerne ändern! Und ergänzen sowies
 - Als faule, doch kenntnisreiche Hobbyforscherin möchte ich eine Rangliste der "Top-Kontribuierenden" haben, um meinen Ehrgeiz anzustacheln
 - Als Archivarin möchte ich mit wenig IT-Kenntnissen weitere Bestände über die Software zugänglich machen
 
+## Anreicherung und Verlinkung von Metadaten
 
-### Anreicherung und Verlinkung von Metadaten
-- Anreichern / Erweitern der bereits vorhandenen Daten
-- Serialisierungsbackend
-- Austausch / Verlinkung der Daten mit grösseren sets (speziell wikidata)
+### Anreichern / Erweitern der bereits vorhandenen Daten
 
-### Visualisierungen von Metadaten
+- [Andrea:] Ich sehe nicht, wie man Ort- und Zeitangabe anreichern/erweitern könnte. Und viel mehr gibts nicht an Metadaten (wenn ich das richtig sehe). Kann jemand ein Beispiel geben?
+- [Andrea:] Ich sehe eher das Potenzial zur Standardisierung und Verknüpfung mit Normdaten. Je nach Qualität der Ausgangsdaten könnte das allerdings viel händisches Datenaufräumen bedeuten, und das ist nicht das, was man in einem Hackathon macht, oder?
+- [Andrea:] Ich habe mal auszugsweise angeschaut, was im Feld "Titel" eigentlich so drin steht. Jemand, die/der versiert in automatisierten Textanalysen ist, könnte vielleicht aus den Titel-Feldern was rausholen, was als zusätzliche Verschlagwortung verwendbar wäre? Ich bin leider nicht so jemand Versiertes.
+
+### Serialisierungsbackend
+
+- [Andrea:] Was wäre eine exemplarische Endanwendung, die man mit einem Serialisierungsbackend realisieren könnte, die ohne nicht geht? Ich denke, wir bräuchten etwas Vorzeigbares, was den Nutzen anschaulich macht und womit Leute konkret arbeiten können. Vielleicht ist bei den Use Cases / User Stories was passendes dabei?
+
+### Austausch / Verlinkung der Daten mit grösseren sets (speziell wikidata)
+
+- [Andrea:] Wir können mit Orten und mit Zeiten verlinken. Mehr Metadaten haben wir nicht. Aber Orte und Zeiten sind so generisch, dass sich daraus keine weiteren interessanten "Hangelpfade" in einer Graphenstruktur ergeben. Bzw. zu einem Ort oder zu einer Zeit gibt es jeweils hunderte weiterführende Pfade. Oder an was denkt ihr dabei? Ist z.B. sowas wie "Was war an diesem Tag in dieser Stadt sonst noch los?" realisierbar?
+
+## Visualisierungen von Metadaten
 - Anordnung auf Zeitachse (da vielfach vorhanden)
 - Anordnung auf Karte (da vielfach vorhanden)
 - Anregung: In Handschriftensammlung anhand von verschiedenen Metadaten stufenweise eintauchen, wobei bei jeder Auswahl die gesamte Sammlung wie in einem Diagramm visualisiert wird: [Demonstrator](https://uclab.fh-potsdam.de/fw4/), [Screenshots](https://uclab.fh-potsdam.de/vikus/) (falls Demonstrator nicht läuft)
 - Anregung: Visualisierung Münzkabinett mit interessanter Implementation von Auswahl-Filtern: [Visualisierung](https://uclab.fh-potsdam.de/coins/), [Auswahl-Filter](http://ikmk.smb.museum/tag_search?lang=de)
 
-### Innovativer Bildviewer
+## Innovativer Bildviewer
+
 - "Spaziergänge" durch eine Sammlung, basierend auf IIIF
   - Spaziergang durch Kunstgalerie ([Digirati](https://digirati.com)): [Demonstrator](http://digirati-co-uk.github.io/iiif-gallery/src/), [Code](https://github.com/digirati-co-uk/iiif-gallery), [Anmerkungen zum Code](https://github.com/digirati-co-uk/iiif-gallery/blob/master/design-notes.md)
-
-## Benötigtes Wissen / Tools
-
-- Datenanalyse (Welche Metadaten sind bereits vorhanden? Wo sind Lücken? Wie gut ist die Datenqualität? etc.)
-- modernes / flexibles Frontend zur Erfassung der Daten (Angular / React?) [Anm.: Wer hat Erfahrungen mit React?]
-- WebAPI. Vorschlag: [API Platform](https://api-platform.com/), weil:
-  - von Swissbib bereits benutzt
-  - starke Verankerung mit [graphql](http://graphql.org/)
-  - gut im Zusammenspiel mit React oder Angular
-  - erfährt recht grosse Beachtung in letzter Zeit
-- RDF - Vokabular? (mit Bezug zu Wikidata) 
-- Backend
-
-## Offene Fragen
-
-- Backend: Graphendatenbank? Triplestore? Documentstore?
-- IIIF?
-- Kommunikation nach aussen
-
-### Hinweise zu innovativer Bildviewer
 
 [Günter:]
 
@@ -128,20 +73,10 @@ Mehr oder weniger wilde Spekulationen. Bitte gerne ändern! Und ergänzen sowies
 
 - [Andrea:] Ich sehe das genauso wie Günter. Wenn man die tif-Dateien auf einen IIIF-Server stellen würde, könnte man verschiedene bereits vorhandene IIIF-Viewer benutzen. Anders als bei Manuskripten oder Kunstwerken geht es beim Anschauen der Archivbilder wohl eher nicht um Detailansichten, sondern um geschickte Möglichkeiten, durch das Material durchzublättern, es zu entdecken und zu erschließen.
 
-- [Günter:] ich sehr mich im Moment vor allem beim Thema "Anreicherung und Verlinkung von Metadaten" Wenn ich weitere Töpfe aufmache, bin ich restlos verzettelt...
+## Bildannotation
 
-### Hinweise zu Anreicherung und Verlinkung von Metadaten
+...
 
-#### Anreichern / Erweitern der bereits vorhandenen Daten
+## Exploration des Bestandes
 
-- [Andrea:] Ich sehe nicht, wie man Ort- und Zeitangabe anreichern/erweitern könnte. Und viel mehr gibts nicht an Metadaten (wenn ich das richtig sehe). Kann jemand ein Beispiel geben?
-- [Andrea:] Ich sehe eher das Potenzial zur Standardisierung und Verknüpfung mit Normdaten. Je nach Qualität der Ausgangsdaten könnte das allerdings viel händisches Datenaufräumen bedeuten, und das ist nicht das, was man in einem Hackathon macht, oder?
-- [Andrea:] Ich habe mal auszugsweise angeschaut, was im Feld "Titel" eigentlich so drin steht. Jemand, die/der versiert in automatisierten Textanalysen ist, könnte vielleicht aus den Titel-Feldern was rausholen, was als zusätzliche Verschlagwortung verwendbar wäre? Ich bin leider nicht so jemand Versiertes.
-
-#### Serialisierungsbackend
-
-- [Andrea:] Was wäre eine exemplarische Endanwendung, die man mit einem Serialisierungsbackend realisieren könnte, die ohne nicht geht? Ich denke, wir bräuchten etwas Vorzeigbares, was den Nutzen anschaulich macht und womit Leute konkret arbeiten können. Vielleicht ist bei den Use Cases / User Stories was passendes dabei?
-
-#### Austausch / Verlinkung der Daten mit grösseren sets (speziell wikidata)
-
-- [Andrea:] Wir können mit Orten und mit Zeiten verlinken. Mehr Metadaten haben wir nicht. Aber Orte und Zeiten sind so generisch, dass sich daraus keine weiteren interessanten "Hangelpfade" in einer Graphenstruktur ergeben. Bzw. zu einem Ort oder zu einer Zeit gibt es jeweils hunderte weiterführende Pfade. Oder an was denkt ihr dabei? Ist z.B. sowas wie "Was war an diesem Tag in dieser Stadt sonst noch los?" realisierbar?
+...
