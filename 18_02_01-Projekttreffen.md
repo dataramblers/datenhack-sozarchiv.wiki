@@ -1,5 +1,3 @@
-# Projekttreffen 1.2.18
-
 13 - 14 Uhr, Cafeteria UB
 
 ## Traktandensammlung
