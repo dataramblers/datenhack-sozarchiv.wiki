@@ -4,7 +4,7 @@
 
 ## Traktandensammlung
 
-* Entscheid [Datenset](Mögliche Datensets)
+* Entscheid [Datenset](Mögliche-Datensets)
 * Diskussion & Entscheid Use Cases / User stories => Ziel des Projektes
 * Diskussion & Entscheid [Interne Kommunikation](Interne Kommunikation) (Wiki? Issues?)
 * Entscheid (falls Zeit reicht): Aufteilung erste Arbeiten
