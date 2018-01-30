@@ -6,11 +6,11 @@
 
 * Entscheid [Datenset](Mögliche-Datensets)
 * Diskussion & Entscheid Use Cases / User stories => Ziel des Projektes
-* Diskussion & Entscheid [Interne Kommunikation](Interne Kommunikation) (Wiki? Issues?)
+* Diskussion & Entscheid [Interne Kommunikation](Interne-Kommunikation) (Wiki? Issues?)
 * Entscheid (falls Zeit reicht): Aufteilung erste Arbeiten
 
 ## Zur Vorbereitung
 
-* [Mögliche Datensets](Mögliche Datensets)
-* [Mögliche Technologien Tools](Mögliche Technologien Tools)
-* [Mögliche Use Cases (Projektidee)](Mögliche Use Cases (Projektidee))
+* [Mögliche Datensets](Mögliche-Datensets)
+* [Mögliche Technologien Tools](Mögliche-Technologien-Tools)
+* [Mögliche Use Cases (Projektidee)](Mögliche-Use-Cases-(Projektidee))
