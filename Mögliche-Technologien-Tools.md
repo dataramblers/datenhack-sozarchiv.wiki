@@ -12,5 +12,8 @@ Welche Technologien und Tools wollen wir verwenden? Wofür benötigen wir Expert
 - IIIF?
 - Text-Processing von CSV-Dateien?
 - Triplestore oder ElasticSearch? Was würde uns bei DIESEN Daten ein Triplestore bringen? Aus ElasticSearch könnten wir die Daten als JSON-LD rausspielen, und dann wären sie auch für LOD-Technologien ansprechbar.
+- API:
+    - aufgepeppte relationale DB als Data Provider, dann kann man zwischen verschiedenen Backend hin- und her-wechseln.
+    - Hydra: Versuch einer Standardisierung von REST-Kommunikation, REST-Server teilt dem Client mit, wie man mit ihm kommuniziert, dadurch muss man den Client nicht extra serverspezifisch bauen. Ist inzwischen vom WWWC anerkannt
 
 - Kommunikation nach aussen?
