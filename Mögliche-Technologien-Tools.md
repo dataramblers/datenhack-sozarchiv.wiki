@@ -11,5 +11,6 @@ Welche Technologien und Tools wollen wir verwenden? Wofür benötigen wir Expert
 - Backend: Graphendatenbank? Triplestore? Documentstore? Bildserver?
 - IIIF?
 - Text-Processing von CSV-Dateien?
+- Triplestore oder ElasticSearch? Was würde uns bei DIESEN Daten ein Triplestore bringen? Aus ElasticSearch könnten wir die Daten als JSON-LD rausspielen, und dann wären sie auch für LOD-Technologien ansprechbar.
 
 - Kommunikation nach aussen?
