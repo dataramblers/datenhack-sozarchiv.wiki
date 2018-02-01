@@ -2,6 +2,7 @@
 
 ## Traktandensammlung
 
+* Ressourcen
 * Entscheid [Datenset](Mögliche-Datensets)
 * Diskussion & Entscheid Use Cases / User stories => Ziel des Projektes
 * Diskussion & Entscheid [Interne Kommunikation](Interne-Kommunikation) (Wiki? Issues?)
