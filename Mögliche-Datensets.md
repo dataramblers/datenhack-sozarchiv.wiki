@@ -23,6 +23,7 @@ Die drei Datensets:
 
 ## Juchhuu, weitere Metadaten sind aufgetaucht!
 
+- https://www.bild-video-ton.ch/
 - werden vom SozArch nicht mit veröffentlicht, sind aber zugänglich
 - auf diesen Daten liegt copyright SozArch
 - intellektuell erstellte Schlagwörter
