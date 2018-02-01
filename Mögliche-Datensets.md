@@ -14,6 +14,7 @@ Die drei Datensets:
 - **Titel**: Titel und Beschreibung des Fotos (Typ: CHAR)
 - **Zeit**: Zeitangabe, wann das Foto entstanden ist. Das Attribut beinhaltet verschiedene Zeitgruppierungen. Z.B. «Neuzeit;20.Jh;1901-1950;1941-1950; 1944». (Typ: CHAR)
 - **Ort**: Ortsangabe, wo das Foto geschossen wurde. Das Attribut beinhaltet verschiedene räumliche Gruppierungen: «Kontinent;Land;Region;Ort». Z.B. «Europa;Frankreich;Rhône-Alpes;Lyon». (Typ: CHAR)
+- Die Zeit-, Ort- und Schlagwortdaten sind jeweils absteigend von sehr allgemein zu sehr konkret aufgelistet.
 
 ## Vorhandene Schnittstellen/Auslieferungsformen der Daten (für alle drei Quellen):
 
