@@ -13,3 +13,6 @@
 * [Mögliche Datensets](Mögliche-Datensets)
 * [Mögliche Technologien Tools](Mögliche-Technologien-Tools)
 * [Mögliche Use Cases (Projektidee)](Mögliche-Use-Cases-(Projektidee))
+
+## Abmeldungen
+* Tobinski kann an diesem Treffen eider nicht teilnehmen.
