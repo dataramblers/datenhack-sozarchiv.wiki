@@ -5,7 +5,10 @@ Wer hat Interesse mitzumachen? Wer könnte welche Expertise beisteuern oder hät
     - gerne Backend
     - API
     - Serialisierungs-Backend, Server, Triplestore, Suchmaschine
-- tobinski: I could help with api plattform, frontend and datamodel work if needed.
+- tobinski: 
+    - Realistischerweise kann ich 2-3 Tage helfen etwas zu bauen
+    - Frontend in Agnular
+    - Interesse an API design und Backend
 - Sebastian:
     - 8 Tage
     - Anreicherung von Metadaten
