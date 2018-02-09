@@ -1,8 +1,8 @@
-Diese Seite listet drei Datensets des Schweizerischen Sozialarchivs, mit denen wir arbeiten könnten. Wir sollten uns auf ein Datenset und einen oder höchstens zwei Themenkomplexe konzentrieren. Auf welche?
+Diese Seite listet drei Datensets des Schweizerischen Sozialarchivs, mit denen wir zu Beginn bei der Ideensammlung gestartet sind. Die Seite dient momentan als Fallback- und Hintergrundinfo.
 
 Idealerweise könnte die App so generisch sein, dass ohne weiteres auch andere Bilddaten eingespielt werden können.
 
-Die drei Datensets:
+## Die drei Datensets:
 
 - [Bildarchiv des Schweizerischen Arbeiterhilfswerks (SAH)](https://data.stadt-zuerich.ch/dataset/sozialarchiv-sah)
 - [Bildarchiv des Lebensmittelverein Zürich (LVZ)](https://data.stadt-zuerich.ch/dataset/sozialarchiv-lvz)
@@ -34,3 +34,22 @@ Die drei Datensets:
 
 - Andrea: Habe keine super starken Präferenzen. Von der Datenstruktur und den Formaten scheinen mir alle drei quasi identisch zu sein. Inhaltlich interessiert mich der LVZ am wenigsten, und beim Wandervogelverein habe ich ein bisschen Bedenken, dass das völkisch-gruselig werden könnte.
 - Sebastian: Meine Präferenz liegt bei der Fotosammlung des SAH
+
+## Über das Sozialarchiv
+
+Das Sozialarchiv (https://www.sozialarchiv.ch) ist als
+Gedächtnisinstitution eine der ersten Anlaufstellen, wenn es um die
+Sozial- und Wirtschaftsgeschichte der modernen Schweiz geht.
+Dementsprechend sind in ihrem Fundus auch viele interessante
+retrodigitalisierte Quellen zu finden, so u.a.:
+
+- Fotosammlung Wandervogel:
+https://data.stadt-zuerich.ch/dataset/sozialarchiv-wandervogel
+- Bildarchiv Schweizerisches Arbeiterhilfswerk:
+https://data.stadt-zuerich.ch/dataset/sozialarchiv-sah
+- Bildarchiv Lebensmittelverein:
+https://data.stadt-zuerich.ch/dataset/sozialarchiv-lvz
+
+Weitere Datenbestände sind in dieser Liste zu finden, wobei es sich im
+Einzelfall jedoch um Quellen unter einer unfreien Lizenz handeln könnte:
+https://www.sozialarchiv.ch/spezialseiten/portale-mit-digitalen-quellen/
