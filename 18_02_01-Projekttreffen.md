@@ -7,6 +7,7 @@
 * Diskussion & Entscheid Use Cases / User stories => Ziel des Projektes
 * Diskussion & Entscheid [Interne Kommunikation](Interne-Kommunikation) (Wiki? Issues?)
 * Entscheid (falls Zeit reicht): Aufteilung erste Arbeiten
+* Sprache auf Github EN||DE
 
 ## Zur Vorbereitung
 
