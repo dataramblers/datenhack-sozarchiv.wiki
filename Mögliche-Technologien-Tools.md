@@ -10,6 +10,7 @@ Welche Technologien und Tools wollen wir verwenden? Wofür benötigen wir Expert
 - RDF-Vokabular? (mit Bezug zu Wikidata) 
 - Backend: Graphendatenbank? Triplestore? Documentstore? Bildserver?
 - IIIF?
+  - Einge [Hintergründe zu IIIF](https://github.com/IIIF/awesome-iiif)
 - Text-Processing von CSV-Dateien?
 - Triplestore oder ElasticSearch? Was würde uns bei DIESEN Daten ein Triplestore bringen? Aus ElasticSearch könnten wir die Daten als JSON-LD rausspielen, und dann wären sie auch für LOD-Technologien ansprechbar.
 - API:
