@@ -1,4 +1,5 @@
 ## Diskussionspunkte
+
 - Stand Datenhack-Wettbewerb
 - Hosting Infrastruktur: Wo aufsetzen? Längerfristige Perspektive?
    - Aktuell: UB und DigitalOcean
@@ -13,13 +14,16 @@
   - Wie generisch ist ein Layer
 - [Nachnutzung Afrika-Portal?](https://github.com/dataramblers/datenhack-frontend/issues/2)
   - Welche Usecases deckt das Afrika-Projekt ab?
-- Stand Metadaten: Alles da, was wir benötigen?
-  - Weitere Anreicherung der Metadaten?
-- Datenmodell
-  - Was für ein Datenmodell brauchen wir?
 - Interaction Design
   - Was für Funktionen hat das Frontend?
+  - Präzisere / umfangreichere [User stories](https://github.com/dataramblers/datenhack-sozarchiv#use-cases) notwendig?
+- Stand Metadaten: Alles da, was wir benötigen?
+  - Weitere Anreicherung der Metadaten?
+  - Zugang zu Rohdaten (vgl. [Issue #5](https://github.com/dataramblers/datenhack-sozarchiv/issues/5))
+- Datenmodell
+  - Was für ein Datenmodell brauchen wir?
 - Anforderungen an Softwarequalität
+  - [Umfang von Specs](https://github.com/dataramblers/datenhack-frontend/issues/4)
 - [Codingdavinci](https://codingdavinci.de/events/ost/)
   - @guenterh hat die Frage aufgeworfen, ob wir daran teilnehmen wollen. 
 
