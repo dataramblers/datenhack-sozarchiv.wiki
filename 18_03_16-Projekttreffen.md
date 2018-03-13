@@ -1,6 +1,7 @@
 ## Diskussionspunkte
 
 - Stand Datenhack-Wettbewerb
+- Verwendete Lizenzen
 - Hosting Infrastruktur: Wo aufsetzen? Längerfristige Perspektive?
    - Aktuell: UB und DigitalOcean
    - Domain dataramblers.io
