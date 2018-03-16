@@ -17,7 +17,7 @@
   - Welche Usecases deckt das Afrika-Projekt ab?
 - Interaction Design
   - Was für Funktionen hat das Frontend?
-  - Präzisere / umfangreichere [User stories](https://github.com/dataramblers/datenhack-sozarchiv#use-cases) notwendig?
+  - Präzisere / umfangreichere [User stories](https://github.com/dataramblers/datenhack-sozarchiv#use-cases) notwendig? (siehe Requ_Spec_Doku/Use_Cases.mkd)
   - Bitte laufend Ideen für nachfolgende User Stories sammeln. Wann entscheiden?
 - Stand Metadaten: Alles da, was wir benötigen?
   - Weitere Anreicherung der Metadaten?
