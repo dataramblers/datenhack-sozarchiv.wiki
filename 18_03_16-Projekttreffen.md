@@ -18,15 +18,21 @@
 - Interaction Design
   - Was für Funktionen hat das Frontend?
   - Präzisere / umfangreichere [User stories](https://github.com/dataramblers/datenhack-sozarchiv#use-cases) notwendig?
+  - Bitte laufend Ideen für nachfolgende User Stories sammeln. Wann entscheiden?
 - Stand Metadaten: Alles da, was wir benötigen?
   - Weitere Anreicherung der Metadaten?
   - Zugang zu Rohdaten (vgl. [Issue #5](https://github.com/dataramblers/datenhack-sozarchiv/issues/5))
+  - Problem (?): Die Metadaten enthalten keinen knappen Bildtitel
 - Datenmodell
   - Was für ein Datenmodell brauchen wir?
 - Anforderungen an Softwarequalität
   - [Umfang von Specs](https://github.com/dataramblers/datenhack-frontend/issues/4)
 - [Codingdavinci](https://codingdavinci.de/events/ost/)
-  - @guenterh hat die Frage aufgeworfen, ob wir daran teilnehmen wollen. 
+  - @guenterh hat die Frage aufgeworfen, ob wir daran teilnehmen wollen.
+- Kommunikation
+  - Sprache? Vorschlag: Issues und Wiki können in Deutsch sein, alles andere in EN, vor allem zentrale User-Stories-, Spec-Dokumente, sowie die Dokumentation
+  - Wo organisatorische und Metadiskussionen führen? In github wäre gut, wegen Nachvollziehbarkeit (nicht Mail). Ein extra Repo dafür? Ein extra Issue dafür?
+  - Irgendwelche Tipps und Hinweise untereinander zu unserer bisherigen Arbeitsweise mit github?
 
 ## Diskussionsziele
 - Architektur / Komponenten definiert
